@@ -14,8 +14,9 @@ export default function Services() {
     {
       icon: <Sparkles className="w-12 h-12" />,
       title: "Basic Clean",
-      price: "$80",
-      description: "Perfect for regular maintenance and upkeep",
+      price: "$100–$200+",
+      description:
+        "Perfect for regular upkeep. Pricing varies by home size and cleaning needs.",
       features: [
         "Dusting all surfaces",
         "Vacuum and mop floors",
@@ -55,7 +56,7 @@ export default function Services() {
     },
     {
       icon: <Building className="w-12 h-12" />,
-      title: "Airbnb Cleaning",
+      title: "Airbnb Turnovers",
       price: "$80+",
       description: "Quick turnaround for your rental property",
       features: [
